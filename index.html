@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title> Happy Birthday ke-17 - Calisha Thalia Adiska</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Nunito:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="gate">
+  <div>
+    <h1 id="gateT">Ada kejutan buat kamu, Caca!</h1>
+    <p>Nyalakan suara ya, biar lengkap.</p>
+    <button class="main" id="open">Buka kejutannya</button>
+  </div>
+</div>
+
+<video id="bg" autoplay muted loop playsinline></video>
+<div id="veil"></div>
+<audio id="aud" preload="auto"></audio>
+
+<main class="wrap">
+  <section class="hero">
+    <small id="age">Tujuh belas tahun</small>
+    <h1>Selamat ulang tahun, <i id="nm">Calisha Thalia Adiska</i></h1>
+    <p id="msg">Hari ini milik kamu. Aku kumpulin beberapa momen kecil di sini supaya kamu tahu betapa berartinya kamu buat aku.</p>
+    <div class="row"><button class="main" id="hDisc">Pilih lagu kita</button><a href="#momen"><button>Lihat momen kita</button></a></div>
+  </section>
+
+  <section id="lagu" hidden>
+    <h2>Lagu untuk hari ini</h2>
+    <p class="sub">Pilih satu. Lalu ambil file lagunya dari perangkatmu supaya bisa diputar di sini.</p>
+    
+  </section>
+
+  <section id="momen">
+    <div class="row" style="justify-content:space-between;margin-bottom:20px">
+      <div><h2>Momen kita</h2><p class="sub" style="margin:0">Tekan Putar cerita, fotonya berganti sendiri dengan tulisannya.</p></div>
+      <button class="main adm" id="addM">Tambah momen</button>
+    </div>
+    <div class="moments" id="moments"></div>
+  </section>
+
+  <section id="film">
+    <h2>Nonton bareng</h2>
+    <p class="sub">Pilih filmnya, lalu langsung putar di sini.</p>
+    <div id="cinema"><p id="cinP">Belum ada film. Pilih file film untuk mulai menonton.</p></div>
+    <div class="row" style="margin-top:14px">
+      <button class="main adm" id="pickF">Pilih film</button>
+      <button id="fs">Layar penuh</button>
+      <span id="fname" class="sub" style="margin:0"></span>
+    </div>
+    <input type="file" id="fileF" accept="video/*" hidden>
+  </section>
+
+  <footer>
+    <div class="row" style="justify-content:center">
+      <button class="adm" id="setBg">Ganti video latar</button>
+      <button class="adm" id="setTxt">Ubah nama dan pesan</button>
+    </div>
+    <p>Dibuat dengan sayang untuk hari ulang tahunmu yang ke-17.</p>
+    <a href="#" id="lg">masuk</a>
+    <input type="file" id="fileBg" accept="video/*" hidden>
+  </footer>
+</main>
+
+<dialog id="dM"><form method="dialog" id="fM">
+  <h3 id="dMt">Momen baru</h3>
+  <label>Tanggal</label><input type="date" id="mD">
+  <label>Judul</label><input type="text" id="mT" maxlength="60">
+  <label>Cerita</label><textarea id="mP" maxlength="400"></textarea>
+  <label>Foto dan tulisannya (pilih banyak foto sekaligus)</label><input type="file" id="mF" accept="image/*" multiple><div id="mS"></div>
+  <div class="row" style="margin-top:18px;justify-content:flex-end"><button value="x" type="button" id="mX">Batal</button><button class="main" type="submit">Simpan</button></div>
+</form></dialog>
+
+<dialog id="dT"><form method="dialog">
+  <h3>Nama dan pesan</h3>
+  <label>Nama dia</label><input type="text" id="tN" maxlength="30">
+  <label>Pesan di halaman depan</label><textarea id="tM" maxlength="300"></textarea>
+  <div class="row" style="margin-top:18px;justify-content:flex-end"><button type="button" id="tX">Batal</button><button class="main" type="submit">Simpan</button></div>
+</form></dialog>
+
+<dialog id="dL"><form method="dialog" id="fL"><h3>Masuk</h3>
+  <label>Nama akun</label><input type="text" id="lU" autocomplete="username">
+  <label>Sandi</label><input type="password" id="lP" autocomplete="current-password">
+  <p id="lE" style="color:var(--rose);margin:8px 0 0;min-height:1.4em"></p>
+  <div class="row" style="margin-top:10px;justify-content:flex-end"><button type="button" id="lX">Batal</button><button class="main" type="submit">Masuk</button></div>
+</form></dialog>
+<div id="player" hidden><h3>Pilih lagu</h3><p class="sub" style="margin:4px 0 12px;font-size:.9rem">Ketuk Putar untuk memulai.</p><div id="tracks"></div></div>
+<button id="disc" aria-label="Pilih lagu" aria-expanded="false"><svg viewBox="0 0 120 80" width="96" height="64" aria-hidden="true"><rect x="2" y="2" width="116" height="76" rx="9" fill="#2a1230" stroke="#ff8fa3" stroke-width="3"/><rect x="14" y="10" width="92" height="30" rx="5" fill="#ffd9c7"/><text x="60" y="30" text-anchor="middle" font-size="12" font-family="Fraunces,Georgia,serif" fill="#2a1230">Untuk Kamu</text><rect x="24" y="48" width="72" height="24" rx="12" fill="#1a0f1f" stroke="#f6c177" stroke-width="2"/><g class="reel" style="transform-origin:42px 60px"><circle cx="42" cy="60" r="8" fill="#fff3ee"/><path d="M42 53v14M35 60h14M37 55l10 10M47 55L37 65" stroke="#2a1230" stroke-width="2"/></g><g class="reel" style="transform-origin:78px 60px"><circle cx="78" cy="60" r="8" fill="#fff3ee"/><path d="M78 53v14M71 60h14M73 55l10 10M83 55L73 65" stroke="#2a1230" stroke-width="2"/></g></svg></button>
+<div id="story" hidden><div id="bars"></div><div id="stage"></div><div id="cap"></div><button id="sx" aria-label="Tutup">×</button><button id="sp" aria-label="Sebelumnya"></button><button id="sn" aria-label="Berikutnya"></button></div>
+<canvas id="fx"></canvas>
+
+<script src="script.js"></script>
+<script src="bioskop.js"></script>
+<script src="tetap.js"></script>
+<script src="kue.js"></script>
+</body>
+</html>

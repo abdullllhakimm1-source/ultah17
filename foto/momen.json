@@ -1,0 +1,82 @@
+{
+  "cname": "",
+  "cmsg": "",
+  "moments": [
+    {
+      "id": 1,
+      "date": "2025-12-27",
+      "title": "Pertama kali kita jadian",
+      "text": "Tekan Putar cerita untuk lihat contohnya.",
+      "slides": [
+        {
+          "img": "",
+          "cap": "Tekan Putar cerita untuk lihat contohnya."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "date": "2025-12-29",
+      "title": "Hari ultah calisha pertama pas jadian",
+      "text": "hakim merayakan ultahnya calisha thalia adiska",
+      "slides": [
+        {
+          "img": "foto/Hari-ultah-calisha-pertama-pas-jadian-2-1.jpg",
+          "cap": "Ultah pertama Calisha pas udah jadian, 29/12/2025"
+        },
+        {
+          "img": "foto/Hari-ultah-calisha-pertama-pas-jadian-2-2.jpg",
+          "cap": "rayakan hari spesial calisha bareng hakim"
+        },
+        {
+          "img": "foto/Hari-ultah-calisha-pertama-pas-jadian-2-3.jpg",
+          "cap": "Momen manis yang masih hangat sampai sekarang"
+        },
+        {
+          "img": "foto/Hari-ultah-calisha-pertama-pas-jadian-2-4.jpg",
+          "cap": "Ultah pertama kamu sejak kita jadian. Nggak perlu yang ribet, cukup momen kecil bareng gini aja udah bikin hari itu tera"
+        }
+      ]
+    },
+    {
+      "id": 1797910444352,
+      "date": "",
+      "title": "Fotbar setiap acara",
+      "text": "fotbar ini dimana usaha kita yang latihan berhari hari tapi jadi momen kita bersama juga",
+      "slides": [
+        {
+          "img": "foto/Fotbar-setiap-acara-1797910444352-1.jpg",
+          "cap": "Acara GCP 2026"
+        },
+        {
+          "img": "foto/Fotbar-setiap-acara-1797910444352-2.jpg",
+          "cap": "Acara Mahes 2026 (hari ke 1)"
+        },
+        {
+          "img": "foto/Fotbar-setiap-acara-1797910444352-3.jpg",
+          "cap": "Acara Mahes 2026 (hari ke 2)"
+        },
+        {
+          "img": "foto/Fotbar-setiap-acara-1797910444352-4.jpg",
+          "cap": "Acara Smandu"
+        },
+        {
+          "img": "foto/Fotbar-setiap-acara-1797910444352-5.jpg",
+          "cap": "Acara Wisuda 2026"
+        },
+        {
+          "img": "foto/Fotbar-setiap-acara-1797910444352-6.jpg",
+          "cap": "Acara malem tahun baru 2026"
+        },
+        {
+          "img": "foto/Fotbar-setiap-acara-1797910444352-7.jpg",
+          "cap": "Acara Metschorama 2026"
+        },
+        {
+          "img": "foto/Fotbar-setiap-acara-1797910444352-8.jpg",
+          "cap": "Acara Fun Run Metland Cibitung"
+        }
+      ]
+    }
+  ]
+}
